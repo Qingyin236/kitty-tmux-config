@@ -1,0 +1,7 @@
+*.log
+*.swp
+*.swo
+*~
+.env
+.env.*
+kitty/kitty.conf.new
